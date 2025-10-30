@@ -1,5 +1,5 @@
 {
-  "name": "mcp-redis-cloud",
+  "name": "@iflow-mcp/mcp-redis-cloud",
   "version": "1.0.0",
   "description": "MCP Server for interacting with Redis Cloud API",
   "type": "module",
